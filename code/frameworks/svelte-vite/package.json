@@ -57,7 +57,7 @@
     "@storybook/svelte": "7.0.0-alpha.54",
     "@sveltejs/vite-plugin-svelte": "^1.0.0",
     "magic-string": "^0.26.1",
-    "svelte": "^3.0.0",
+    "svelte": "^5.55.7",
     "sveltedoc-parser": "^4.2.1",
     "vite": "^3.1.3"
   },
